@@ -1,0 +1,13 @@
+## .NET build artifacts
+bin/
+obj/
+
+## 로컬 환경 설정 (DB 비밀번호 등 민감 정보)
+.env
+*.local.json
+
+## IDE / OS
+.vs/
+.vscode/
+*.user
+.DS_Store

@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- RobotSimulator 프로젝트의 통신 계층을 그대로 재사용 (IntegrationTest.csproj가
+         ../QueueServer/*.cs 등을 include하는 것과 동일한 관례) -->
+    <Compile Include="../RobotProtocols.cs" />
+    <Compile Include="../Network.cs" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 로봇 제어 채널의 Ping 하트비트를 그대로 재사용하기 위해 Network.cs 포함 -->
+    <Compile Include="../RobotProtocols.cs" />
+    <Compile Include="../Network.cs" />
+  </ItemGroup>
+
+</Project>

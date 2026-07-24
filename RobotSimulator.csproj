@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Angle.cs는 RobotMotionGenerator.cs와 완전히 동일한 내용의 참고용 원본 파일 — 중복 정의 방지를 위해 빌드에서 제외 -->
+    <Compile Remove="Angle.cs" />
+    <!-- RobotQueueServer/RobotWorker는 별도 csproj를 가진 독립 프로젝트 — 이 프로젝트의 기본 glob에서 제외 -->
+    <Compile Remove="RobotQueueServer/**/*.cs" />
+    <None Remove="RobotQueueServer/**/*.cs" />
+    <Compile Remove="RobotWorker/**/*.cs" />
+    <None Remove="RobotWorker/**/*.cs" />
+    <Compile Remove="RobotDataCollectServer/**/*.cs" />
+    <None Remove="RobotDataCollectServer/**/*.cs" />
+    <Compile Remove="RobotPingPongServer/**/*.cs" />
+    <None Remove="RobotPingPongServer/**/*.cs" />
+    <Compile Remove="RobotMainServer/**/*.cs" />
+    <None Remove="RobotMainServer/**/*.cs" />
+    <Compile Remove="RobotCameraServer/**/*.cs" />
+    <None Remove="RobotCameraServer/**/*.cs" />
+  </ItemGroup>
+
+</Project>
